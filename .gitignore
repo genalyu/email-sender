@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Sensitive data
+*.env
+.env.*
+config.local.yaml
+!config.yaml
+
+# Data files (may contain PII)
+emails.csv
+*.csv
+
+# Templates local overrides
+templates/*.local.*
+
+config.yaml
